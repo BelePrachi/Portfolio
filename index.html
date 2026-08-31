@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Prachi Sharad Bele - Computer Science Engineering Student, Web Developer, and AI Enthusiast. Pursuing B.Tech at DY Patil College of Engineering & Technology.">
+  <title>Prachi Sharad Bele | Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- ==========================================================================
+       1. NAVIGATION BAR
+       ========================================================================== -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="Prachi Bele Portfolio Home">
+        <div class="logo-mark">PB</div>
+        <span class="logo-text">Prachi Bele</span>
+      </a>
+
+      <!-- Navigation Menu Links -->
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       2. HERO SECTION
+       ========================================================================== -->
+  <header class="hero" id="home">
+    <div class="hero-container">
+      <!-- Left Column: Headline, Bio & Resume Button -->
+      <div class="hero-content">
+        <div class="badge reveal reveal-stagger" style="--stagger-delay: 0.1s;">
+          <span class="badge-pulse"></span>
+          <span>Available for Internships &amp; Roles</span>
+        </div>
+
+        <h1 class="hero-title reveal reveal-stagger" style="--stagger-delay: 0.2s;">
+          Hi, I am <br />
+          <span class="gradient-text">Prachi Sharad Bele</span>
+        </h1>
+
+        <h2 class="hero-subtitle reveal reveal-stagger" style="--stagger-delay: 0.3s;">
+          Computer Science Engineering Student &amp; Web/AI Developer
+        </h2>
+
+        <p class="hero-description reveal reveal-stagger" style="--stagger-delay: 0.4s;">
+          Passionate software developer building intelligent civic platforms, responsive React applications, and mobile solutions. Currently pursuing B.Tech in CSE at D.Y. Patil College of Engineering &amp; Technology with an 8.88 CGPA.
+        </p>
+
+        <div class="hero-actions reveal reveal-stagger" style="--stagger-delay: 0.5s;">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1B4jLNQgbYWSo8Wfir3JEolO8SDpTn5ZF/view" target="_blank" rel="noopener noreferrer" class="btn btn-resume">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+
+          <a href="#contact" class="btn btn-secondary">
+            <span>Get in Touch</span>
+          </a>
+        </div>
+
+        <!-- Quick Stats Metrics Banner -->
+        <div class="hero-quick-stats reveal reveal-stagger" style="--stagger-delay: 0.6s;">
+          <div class="stat-item">
+            <span class="stat-val">8.88</span>
+            <span class="stat-lbl">CGPA (B.Tech)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">2+</span>
+            <span class="stat-lbl">Internships</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val">3+</span>
+            <span class="stat-lbl">Main Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" style="color: var(--color-amber);">2nd Place</span>
+            <span class="stat-lbl">Hackwars Winner</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Code IDE Window -->
+      <div class="hero-visual reveal-right reveal-stagger" style="--stagger-delay: 0.35s;">
+        <div class="ide-window">
+          <div class="ide-header">
+            <div class="ide-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="ide-tab">
+              <span>🐍</span>
+              <span>prachi_profile.py</span>
+            </div>
+          </div>
+
+          <div class="ide-body font-mono">
+            <div class="code-line"><span class="line-num">1</span><span><span class="code-keyword">class</span> <span class="code-class">Developer</span>:</span></div>
+            <div class="code-line"><span class="line-num">2</span><span>  <span class="code-keyword">def</span> <span class="code-method">__init__</span>(<span class="code-self">self</span>):</span></div>
+            <div class="code-line"><span class="line-num">3</span><span>    <span class="code-self">self</span>.name = <span class="code-string">"Prachi Sharad Bele"</span></span></div>
+            <div class="code-line"><span class="line-num">4</span><span>    <span class="code-self">self</span>.education = <span class="code-string">"B.Tech CSE @ DYP-CET"</span></span></div>
+            <div class="code-line"><span class="line-num">5</span><span>    <span class="code-self">self</span>.cgpa = <span class="code-number">8.88</span></span></div>
+            <div class="code-line"><span class="line-num">6</span><span>    <span class="code-self">self</span>.skills = [<span class="code-string">"Python"</span>, <span class="code-string">"React"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"AI/ML"</span>]</span></div>
+            <div class="code-line"><span class="line-num">7</span><span>    <span class="code-self">self</span>.location = <span class="code-string">"Kolhapur, India"</span></span></div>
+            <div class="code-line"><span class="line-num">8</span><span></span></div>
+            <div class="code-line"><span class="line-num">9</span><span>  <span class="code-keyword">def</span> <span class="code-method">get_status</span>(<span class="code-self">self</span>):</span></div>
+            <div class="code-line"><span class="line-num">10</span><span>    <span class="code-keyword">return</span> <span class="code-string">"Building intelligent web apps &amp; ready to innovate."</span></span></div>
+
+            <!-- Console Output -->
+            <div class="console-output">
+              <span class="console-prompt">sys.log &gt;</span>
+              <span id="typewriter-text"></span>
+              <span class="cursor">|</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       3. ABOUT SECTION
+       ========================================================================== -->
+  <section class="section about" id="about">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Background &amp; Philosophy</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="about-bento">
+        <!-- Left: Editorial Bio Spotlight -->
+        <div class="bento-bio-card reveal-left">
+          <div>
+            <h3 class="editorial-quote">
+              "Engineering meaningful digital experiences through code, AI, and innovation."
+            </h3>
+            <p class="editorial-body">
+              I am a Computer Science Engineering student pursuing my B.Tech degree at <strong>D.Y. Patil College of Engineering &amp; Technology</strong> in Kolhapur (2024 – 2027), following a diploma from <strong>Government Polytechnic, Karad</strong>.
+            </p>
+            <p class="editorial-body">
+              My passion lies in crafting robust web applications, exploring AI algorithms, and translating real-world problems into software solutions—from civic management platforms like <strong>UrbanEye</strong> to mobile applications like <strong>LunaTrack</strong>.
+            </p>
+          </div>
+
+          <div class="philosophy-pill">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <span>Driven by continuous learning, analytical thinking, and real-world execution.</span>
+          </div>
+        </div>
+
+        <!-- Right: Asymmetric Bento Focus Grid -->
+        <div class="bento-side-grid">
+          <!-- Item 1: Computer Engineering -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </span>
+            <h4 class="bento-title">Computer Engineering</h4>
+            <p class="bento-desc">Strong foundation in core engineering &amp; algorithm analysis</p>
+          </div>
+
+          <!-- Item 2: Full Stack Web -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0.1s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </span>
+            <h4 class="bento-title">Full Stack Web</h4>
+            <p class="bento-desc">Building responsive React frontends &amp; backend API integration</p>
+          </div>
+
+          <!-- Item 3: Python & Java -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0.2s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+            </span>
+            <h4 class="bento-title">Python &amp; Java</h4>
+            <p class="bento-desc">Object-oriented programming, data structures &amp; scripting</p>
+          </div>
+
+          <!-- Item 4: Machine Learning -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0.3s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 14a4 4 0 1 1 4-4 4 4 0 0 1-4 4z"></path>
+              </svg>
+            </span>
+            <h4 class="bento-title">Machine Learning</h4>
+            <p class="bento-desc">Exploring data science, model evaluation &amp; AI features</p>
+          </div>
+
+          <!-- Item 5: Problem Solving -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0.4s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+              </svg>
+            </span>
+            <h4 class="bento-title">Problem Solving</h4>
+            <p class="bento-desc">Clean architecture, logic design &amp; efficient algorithms</p>
+          </div>
+
+          <!-- Item 6: Practical Learning -->
+          <div class="bento-mini-card reveal reveal-stagger" style="--stagger-delay: 0.5s;">
+            <span class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+              </svg>
+            </span>
+            <h4 class="bento-title">Practical Learning</h4>
+            <p class="bento-desc">Hands-on projects, hackathons &amp; internship experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. EDUCATION SECTION
+       ========================================================================== -->
+  <section class="section education" id="education">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Academic Journey</span>
+        <h2 class="section-title">Education Timeline</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="education-timeline">
+        <!-- B.Tech Card (Featured) -->
+        <div class="edu-timeline-item reveal reveal-stagger" style="--stagger-delay: 0s;">
+          <div class="edu-timeline-node featured">🏫</div>
+          <div class="edu-content-block">
+            <div class="edu-header-row">
+              <div>
+                <h3 class="edu-degree-title">Bachelor of Technology (B.Tech)</h3>
+                <div class="edu-institution-name">D.Y. Patil College of Engineering and Technology, Kolhapur</div>
+              </div>
+              <span class="edu-duration-badge">2024 – 2027</span>
+            </div>
+            <div class="edu-meta-flex">
+              <span><strong>Field:</strong> Computer Science &amp; Engineering</span>
+              <span><strong>Board/Univ:</strong> Shivaji University</span>
+              <span class="edu-grade-highlight">CGPA: 8.88 / 10.0</span>
+            </div>
+            <div class="coursework-chips">
+              <span class="course-chip">Software Engineering</span>
+              <span class="course-chip">Design &amp; Analysis of Algorithms</span>
+              <span class="course-chip">Web Development</span>
+              <span class="course-chip">Automata Theory</span>
+              <span class="course-chip">Operating Systems Principles</span>
+              <span class="course-chip">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Diploma Card -->
+        <div class="edu-timeline-item reveal reveal-stagger" style="--stagger-delay: 0.15s;">
+          <div class="edu-timeline-node">🏛️</div>
+          <div class="edu-content-block">
+            <div class="edu-header-row">
+              <div>
+                <h3 class="edu-degree-title">Diploma in Engineering</h3>
+                <div class="edu-institution-name">Government College of Polytechnic, Karad</div>
+              </div>
+              <span class="edu-duration-badge">2021 – 2024</span>
+            </div>
+            <div class="edu-meta-flex">
+              <span><strong>Field:</strong> Computer Science &amp; Engineering</span>
+              <span><strong>Board/Univ:</strong> MSBTE</span>
+              <span class="edu-grade-highlight">Percentage: 84.91 / 100</span>
+            </div>
+            <div class="coursework-chips">
+              <span class="course-chip">Data Structures</span>
+              <span class="course-chip">Database Management System</span>
+              <span class="course-chip">Java Programming</span>
+              <span class="course-chip">Client Side Scripting</span>
+              <span class="course-chip">Computer Security</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSC Card -->
+        <div class="edu-timeline-item reveal reveal-stagger" style="--stagger-delay: 0.3s;">
+          <div class="edu-timeline-node">📝</div>
+          <div class="edu-content-block">
+            <div class="edu-header-row">
+              <div>
+                <h3 class="edu-degree-title">SSC (10th Grade)</h3>
+                <div class="edu-institution-name">Vithamata Vidyalaya, Karad</div>
+              </div>
+              <span class="edu-duration-badge">2020 – 2021</span>
+            </div>
+            <div class="edu-meta-flex">
+              <span><strong>Field:</strong> General Science &amp; Mathematics</span>
+              <span><strong>Board/Univ:</strong> Maharashtra State Board</span>
+              <span class="edu-grade-highlight">Percentage: 89.00 / 100</span>
+            </div>
+            <div class="coursework-chips">
+              <span class="course-chip">Mathematics</span>
+              <span class="course-chip">Science &amp; Technology</span>
+              <span class="course-chip">Social Sciences</span>
+              <span class="course-chip">Languages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. SKILLS SECTION
+       ========================================================================== -->
+  <section class="section skills" id="skills">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technical Competencies</span>
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <!-- Category Navigation Tabs -->
+      <div class="skills-tab-bar reveal">
+        <button class="skill-tab-btn active" data-category="All">All</button>
+        <button class="skill-tab-btn" data-category="Programming">Programming</button>
+        <button class="skill-tab-btn" data-category="Web Development">Web Development</button>
+        <button class="skill-tab-btn" data-category="Databases">Databases</button>
+        <button class="skill-tab-btn" data-category="AI & ML">AI &amp; ML</button>
+        <button class="skill-tab-btn" data-category="Tools">Tools</button>
+      </div>
+
+      <!-- Skill Matrix Cloud -->
+      <div class="skills-cloud-matrix">
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Programming" style="--stagger-delay: 0s;">
+          <div class="skill-matrix-icon">🐍</div>
+          <div><div class="skill-matrix-name">Python</div><div class="skill-matrix-cat">Programming</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Programming" style="--stagger-delay: 0.05s;">
+          <div class="skill-matrix-icon">☕</div>
+          <div><div class="skill-matrix-name">Java</div><div class="skill-matrix-cat">Programming</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Programming" style="--stagger-delay: 0.1s;">
+          <div class="skill-matrix-icon">⚡</div>
+          <div><div class="skill-matrix-name">C / C++</div><div class="skill-matrix-cat">Programming</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Programming" style="--stagger-delay: 0.15s;">
+          <div class="skill-matrix-icon">🐘</div>
+          <div><div class="skill-matrix-name">PHP</div><div class="skill-matrix-cat">Programming</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Web Development" style="--stagger-delay: 0.2s;">
+          <div class="skill-matrix-icon">🎨</div>
+          <div><div class="skill-matrix-name">HTML5 / CSS3</div><div class="skill-matrix-cat">Web Development</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Web Development" style="--stagger-delay: 0.25s;">
+          <div class="skill-matrix-icon">🟨</div>
+          <div><div class="skill-matrix-name">JavaScript (ES6+)</div><div class="skill-matrix-cat">Web Development</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Web Development" style="--stagger-delay: 0.3s;">
+          <div class="skill-matrix-icon">⚛️</div>
+          <div><div class="skill-matrix-name">React.js</div><div class="skill-matrix-cat">Web Development</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Web Development" style="--stagger-delay: 0.35s;">
+          <div class="skill-matrix-icon">🅱️</div>
+          <div><div class="skill-matrix-name">Bootstrap</div><div class="skill-matrix-cat">Web Development</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Databases" style="--stagger-delay: 0.4s;">
+          <div class="skill-matrix-icon">🐬</div>
+          <div><div class="skill-matrix-name">MySQL</div><div class="skill-matrix-cat">Databases</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Databases" style="--stagger-delay: 0.45s;">
+          <div class="skill-matrix-icon">🔥</div>
+          <div><div class="skill-matrix-name">Firebase</div><div class="skill-matrix-cat">Databases</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="AI & ML" style="--stagger-delay: 0s;">
+          <div class="skill-matrix-icon">🔢</div>
+          <div><div class="skill-matrix-name">NumPy</div><div class="skill-matrix-cat">AI &amp; ML</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="AI & ML" style="--stagger-delay: 0.05s;">
+          <div class="skill-matrix-icon">🐼</div>
+          <div><div class="skill-matrix-name">Pandas</div><div class="skill-matrix-cat">AI &amp; ML</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="AI & ML" style="--stagger-delay: 0.1s;">
+          <div class="skill-matrix-icon">📊</div>
+          <div><div class="skill-matrix-name">Matplotlib</div><div class="skill-matrix-cat">AI &amp; ML</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Tools" style="--stagger-delay: 0.15s;">
+          <div class="skill-matrix-icon">💻</div>
+          <div><div class="skill-matrix-name">VS Code</div><div class="skill-matrix-cat">Tools</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Tools" style="--stagger-delay: 0.2s;">
+          <div class="skill-matrix-icon">🐙</div>
+          <div><div class="skill-matrix-name">Git &amp; GitHub</div><div class="skill-matrix-cat">Tools</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Tools" style="--stagger-delay: 0.25s;">
+          <div class="skill-matrix-icon">🌙</div>
+          <div><div class="skill-matrix-name">Eclipse IDE</div><div class="skill-matrix-cat">Tools</div></div>
+        </div>
+
+        <div class="skill-matrix-item reveal reveal-stagger active" data-category="Tools" style="--stagger-delay: 0.3s;">
+          <div class="skill-matrix-icon">🐱</div>
+          <div><div class="skill-matrix-name">Apache Tomcat</div><div class="skill-matrix-cat">Tools</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. EXPERIENCE SECTION
+       ========================================================================== -->
+  <section class="section experience" id="experience">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Professional Experience</span>
+        <h2 class="section-title">Internships &amp; Training</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="experience-timeline">
+        <!-- Item 0: AI Pathshala Internship (Open by default) -->
+        <div class="exp-accordion-card reveal reveal-stagger open" style="--stagger-delay: 0s;">
+          <button class="exp-header-button" aria-expanded="true">
+            <div class="exp-title-meta">
+              <div class="exp-company-logo-box">🤖</div>
+              <div>
+                <h3 class="exp-role-name">AI Research &amp; Web Development Intern</h3>
+                <div class="exp-company-name">AI Pathshala • <span style="color: var(--text-muted); font-size: 0.85rem;">Remote / Virtual</span></div>
+                <div class="exp-duration">16 Jun, 2025 – 16 Sep, 2025</div>
+              </div>
+            </div>
+
+            <svg class="chevron-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <div class="exp-details-body">
+            <ul class="exp-bullet-list">
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Completed a 3-month hands-on internship focused on web development and AI-integrated applications.</span>
+              </li>
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Developed responsive user interfaces and contributed to backend data flows for real-world project assignments.</span>
+              </li>
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Gained practical experience in modern web frameworks, problem-solving, and collaborative developer workflows.</span>
+              </li>
+            </ul>
+
+            <a href="assets/certificates/AI pathshalaa Internship Certificate _20251007_121431_0006 (1).pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Verified Certificate (PDF)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Item 1: Happy Visitors Industrial Training -->
+        <div class="exp-accordion-card reveal reveal-stagger" style="--stagger-delay: 0.15s;">
+          <button class="exp-header-button" aria-expanded="false">
+            <div class="exp-title-meta">
+              <div class="exp-company-logo-box">🌐</div>
+              <div>
+                <h3 class="exp-role-name">Industrial Training (Web Development)</h3>
+                <div class="exp-company-name">Happy Visitors .com • <span style="color: var(--text-muted); font-size: 0.85rem;">Kolhapur, India</span></div>
+                <div class="exp-duration">18 Jun, 2023 – 28 Jul, 2023</div>
+              </div>
+            </div>
+
+            <svg class="chevron-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+
+          <div class="exp-details-body">
+            <ul class="exp-bullet-list">
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Completed intensive industrial training in full-stack web development basics.</span>
+              </li>
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Designed and implemented responsive frontend interfaces for visitor logging and management systems.</span>
+              </li>
+              <li class="exp-bullet-item">
+                <span class="bullet-icon">▹</span>
+                <span>Strengthened core programming, algorithm logic, and collaborative teamwork skills through practical builds.</span>
+              </li>
+            </ul>
+
+            <a href="assets/certificates/diploma internship.pdf" target="_blank" rel="noopener noreferrer" class="btn-cert-link">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Verified Certificate (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. PROJECTS SECTION
+       ========================================================================== -->
+  <section class="section projects" id="projects">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Featured Work</span>
+        <h2 class="section-title">Projects Showcase</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="compact-projects-grid">
+        <!-- Project 0: AI Pathshalaa (Internship Project) -->
+        <div class="compact-project-card reveal reveal-stagger featured-proj-card" style="--stagger-delay: 0s;">
+          <div class="proj-card-banner" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.25) 0%, rgba(139, 92, 246, 0.25) 100%);">
+            <div class="proj-banner-content">
+              <span class="proj-banner-icon">🧠</span>
+              <div>
+                <div class="proj-banner-title">AI Pathshalaa Hub ★</div>
+                <span class="proj-internship-chip">Internship Project</span>
+              </div>
+            </div>
+            <div class="proj-badges-stack">
+              <span class="proj-status-badge internship">
+                <span class="status-dot"></span>
+                Internship
+              </span>
+            </div>
+          </div>
+
+          <div class="proj-card-body">
+            <h3 class="proj-card-title">AI Pathshalaa</h3>
+            <p class="proj-card-desc">Interactive educational platform and workflow hub simplifying AI adoption. Features curated tool tutorials, side-by-side AI comparisons, hands-on automation workflows, and real-time industry updates.</p>
+
+            <div class="proj-card-tech-row">
+              <span class="compact-tech-pill">React.js</span>
+              <span class="compact-tech-pill">AI Workflows</span>
+              <span class="compact-tech-pill">Tool Directory</span>
+              <span class="compact-tech-pill">REST API</span>
+              <span class="compact-tech-pill">Vercel</span>
+            </div>
+          </div>
+
+          <div class="proj-card-footer">
+            <a href="https://ai-pathshalaa.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-footer-link highlight-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 1: UrbanEye -->
+        <div class="compact-project-card reveal reveal-stagger featured-proj-card" style="--stagger-delay: 0.12s;">
+          <div class="proj-card-banner" style="background: linear-gradient(135deg, rgba(34, 211, 238, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%);">
+            <div class="proj-banner-content">
+              <span class="proj-banner-icon">👁️</span>
+              <div>
+                <div class="proj-banner-title">UrbanEye Hub ★</div>
+              </div>
+            </div>
+            <div class="proj-badges-stack">
+              <span class="proj-status-badge active">
+                <span class="status-dot"></span>
+                Active
+              </span>
+            </div>
+          </div>
+
+          <div class="proj-card-body">
+            <h3 class="proj-card-title">UrbanEye</h3>
+            <p class="proj-card-desc">Intelligent civic issue reporting and governance system featuring AI image verification, location intelligence, and automated task routing to municipal teams.</p>
+
+            <div class="proj-card-tech-row">
+              <span class="compact-tech-pill">React</span>
+              <span class="compact-tech-pill">AI Verification</span>
+              <span class="compact-tech-pill">Location Intel</span>
+              <span class="compact-tech-pill">Task Automation</span>
+              <span class="compact-tech-pill">REST API</span>
+            </div>
+          </div>
+
+          <div class="proj-card-footer">
+            <a href="https://urbaneye-ai.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-footer-link highlight-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>Live Demo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: LunaTrack -->
+        <div class="compact-project-card reveal reveal-stagger" style="--stagger-delay: 0.24s;">
+          <div class="proj-card-banner" style="background: linear-gradient(135deg, rgba(244, 63, 94, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%);">
+            <div class="proj-banner-content">
+              <span class="proj-banner-icon">🌙</span>
+              <div>
+                <div class="proj-banner-title">LunaTrack Hub ★</div>
+              </div>
+            </div>
+            <div class="proj-badges-stack">
+              <span class="proj-status-badge completed">
+                <span class="status-dot"></span>
+                Completed
+              </span>
+            </div>
+          </div>
+
+          <div class="proj-card-body">
+            <h3 class="proj-card-title">LunaTrack</h3>
+            <p class="proj-card-desc">Android application built in Java &amp; Firebase to assist women in tracking menstrual cycles, predicting ovulation dates, and providing health insights.</p>
+
+            <div class="proj-card-tech-row">
+              <span class="compact-tech-pill">Java</span>
+              <span class="compact-tech-pill">Android Studio</span>
+              <span class="compact-tech-pill">Firebase</span>
+              <span class="compact-tech-pill">Android SDK</span>
+            </div>
+          </div>
+
+          <div class="proj-card-footer">
+            <a href="https://github.com/BelePrachi/Luna-Track" target="_blank" rel="noopener noreferrer" class="proj-footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: RuralLink -->
+        <div class="compact-project-card reveal reveal-stagger" style="--stagger-delay: 0.36s;">
+          <div class="proj-card-banner" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(34, 211, 238, 0.2) 100%);">
+            <div class="proj-banner-content">
+              <span class="proj-banner-icon">🌾</span>
+              <div>
+                <div class="proj-banner-title">RuralLink Hub ★</div>
+              </div>
+            </div>
+            <div class="proj-badges-stack">
+              <span class="proj-status-badge active">
+                <span class="status-dot"></span>
+                Active
+              </span>
+            </div>
+          </div>
+
+          <div class="proj-card-body">
+            <h3 class="proj-card-title">RuralLink</h3>
+            <p class="proj-card-desc">Python-based platform enabling rural residents to list, discover, and share local machinery, farming tools, and technical skills efficiently.</p>
+
+            <div class="proj-card-tech-row">
+              <span class="compact-tech-pill">Python</span>
+              <span class="compact-tech-pill">Data Structures</span>
+              <span class="compact-tech-pill">Resource Algorithm</span>
+              <span class="compact-tech-pill">CLI Utility</span>
+            </div>
+          </div>
+
+          <div class="proj-card-footer">
+            <a href="https://github.com/BelePrachi/Rural-Link" target="_blank" rel="noopener noreferrer" class="proj-footer-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. ACHIEVEMENTS & CERTIFICATES SECTION
+       ========================================================================== -->
+  <section class="section achievements" id="achievements">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Verified Credentials</span>
+        <h2 class="section-title">Achievements &amp; Certificates</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="compact-achievements-grid">
+        <!-- Item 0: Hackwars 2nd Place (Featured) -->
+        <div class="compact-cert-card reveal reveal-stagger featured-cert-card" style="--stagger-delay: 0s;">
+          <div class="compact-cert-banner" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM copy.webp" data-title="2nd Place in HACKWARS - CTF Challenge" data-org="Dept of CSE &amp; Prarambh Cell, DYPCET Kolhapur" title="Click to view full screen certificate">
+            <img src="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM copy.webp" alt="2nd Place in HACKWARS - CTF Challenge" class="compact-cert-img" loading="lazy" />
+            <span class="compact-cert-badge gold">🏆 2nd Place Award</span>
+            <div class="compact-cert-overlay">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>View Certificate</span>
+            </div>
+          </div>
+
+          <div class="compact-cert-body">
+            <div class="compact-cert-date">March 24, 2025</div>
+            <h3 class="compact-cert-title">2nd Place in HACKWARS - CTF Challenge</h3>
+            <div class="compact-cert-org">Dept of CSE &amp; Prarambh Cell, DYPCET Kolhapur</div>
+            <p class="compact-cert-desc">Secured 2nd place in HACKWARS CTF Challenge during the Zero Day Workshop at DYPCET, Kolhapur.</p>
+          </div>
+
+          <div class="compact-cert-footer">
+            <button class="cert-footer-btn highlight-link" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM copy.webp" data-title="2nd Place in HACKWARS - CTF Challenge" data-org="Dept of CSE &amp; Prarambh Cell, DYPCET Kolhapur">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Expand Certificate</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 1: CODESHETRA -->
+        <div class="compact-cert-card reveal reveal-stagger" style="--stagger-delay: 0.1s;">
+          <div class="compact-cert-banner" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.24 PM copy.webp" data-title="CODESHETRA - TECH-SYMPOSIUM 2K26" data-org="DKTE Institute, Ichalkaranji (IEEE Branch)" title="Click to view full screen certificate">
+            <img src="assets/images/WhatsApp Image 2026-08-22 at 6.35.24 PM copy.webp" alt="CODESHETRA - TECH-SYMPOSIUM 2K26" class="compact-cert-img" loading="lazy" />
+            <span class="compact-cert-badge">🎖️ National Event</span>
+            <div class="compact-cert-overlay">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>View Certificate</span>
+            </div>
+          </div>
+
+          <div class="compact-cert-body">
+            <div class="compact-cert-date">March 07, 2026</div>
+            <h3 class="compact-cert-title">CODESHETRA - TECH-SYMPOSIUM 2K26</h3>
+            <div class="compact-cert-org">DKTE Institute, Ichalkaranji (IEEE Branch)</div>
+            <p class="compact-cert-desc">Certificate of participation in CODESHETRA National Level Technical Event at TECH-SYMPOSIUM 2K26.</p>
+          </div>
+
+          <div class="compact-cert-footer">
+            <button class="cert-footer-btn highlight-link" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.24 PM copy.webp" data-title="CODESHETRA - TECH-SYMPOSIUM 2K26" data-org="DKTE Institute, Ichalkaranji (IEEE Branch)">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Expand Certificate</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2: Mini Hackathon -->
+        <div class="compact-cert-card reveal reveal-stagger" style="--stagger-delay: 0.2s;">
+          <div class="compact-cert-banner" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM (1) copy.webp" data-title="Mini Hackathon Technovation 1.0" data-org="BSIET Kolhapur" title="Click to view full screen certificate">
+            <img src="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM (1) copy.webp" alt="Mini Hackathon Technovation 1.0" class="compact-cert-img" loading="lazy" />
+            <span class="compact-cert-badge">💡 Hackathon</span>
+            <div class="compact-cert-overlay">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>View Certificate</span>
+            </div>
+          </div>
+
+          <div class="compact-cert-body">
+            <div class="compact-cert-date">November 08, 2025</div>
+            <h3 class="compact-cert-title">Mini Hackathon Technovation 1.0</h3>
+            <div class="compact-cert-org">BSIET Kolhapur</div>
+            <p class="compact-cert-desc">Awarded Certificate of Participation for performance in Mini Hackathon Technovation 1.0 2025.</p>
+          </div>
+
+          <div class="compact-cert-footer">
+            <button class="cert-footer-btn highlight-link" data-lightbox data-img="assets/images/WhatsApp Image 2026-08-22 at 6.35.23 PM (1) copy.webp" data-title="Mini Hackathon Technovation 1.0" data-org="BSIET Kolhapur">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Expand Certificate</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 3: AI Internship PDF -->
+        <div class="compact-cert-card reveal reveal-stagger" style="--stagger-delay: 0.3s;">
+          <div class="compact-cert-pdf-banner">
+            <span class="pdf-emoji">📜</span>
+            <span class="compact-cert-badge">📜 Internship</span>
+          </div>
+
+          <div class="compact-cert-body">
+            <div class="compact-cert-date">Completed Sep 2025</div>
+            <h3 class="compact-cert-title">AI &amp; Web Development Internship</h3>
+            <div class="compact-cert-org">AI Pathshala</div>
+            <p class="compact-cert-desc">Official certificate for 3 months of web application development and AI feature integration.</p>
+          </div>
+
+          <div class="compact-cert-footer">
+            <a href="assets/certificates/AI pathshalaa Internship Certificate _20251007_121431_0006 (1).pdf" target="_blank" rel="noopener noreferrer" class="cert-footer-btn highlight-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Item 4: Diploma Training PDF -->
+        <div class="compact-cert-card reveal reveal-stagger" style="--stagger-delay: 0.4s;">
+          <div class="compact-cert-pdf-banner">
+            <span class="pdf-emoji">📜</span>
+            <span class="compact-cert-badge">🎓 Industry Training</span>
+          </div>
+
+          <div class="compact-cert-body">
+            <div class="compact-cert-date">Completed Jul 2023</div>
+            <h3 class="compact-cert-title">Diploma Industrial Training</h3>
+            <div class="compact-cert-org">Happy Visitors .com</div>
+            <p class="compact-cert-desc">Industrial training certification in full-stack web development and visitor management features.</p>
+          </div>
+
+          <div class="compact-cert-footer">
+            <a href="assets/certificates/diploma internship.pdf" target="_blank" rel="noopener noreferrer" class="cert-footer-btn highlight-link">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox Viewer Modal -->
+    <div id="lightbox-modal" class="lightbox-modal" style="display: none;">
+      <div class="lightbox-content">
+        <button id="lightbox-close" class="lightbox-close-btn" aria-label="Close certificate lightbox viewer">✕</button>
+        <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+        <div class="lightbox-caption">
+          <div id="lightbox-title"></div>
+          <div id="lightbox-org" style="color: var(--color-accent-light); font-size: 0.9rem; font-weight: 500; margin-top: 0.2rem;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       9. CONTACT SECTION
+       ========================================================================== -->
+  <section class="section contact" id="contact">
+    <div class="section-container">
+      <div class="section-header reveal">
+        <span class="section-tag">Direct Communication</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="section-underline"></div>
+      </div>
+
+      <div class="contact-split-grid">
+        <!-- Left Column: Direct Info Panel -->
+        <div class="contact-info-panel reveal-left">
+          <div>
+            <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.6rem;">
+              Let's Connect &amp; Collaborate
+            </h3>
+            <p style="color: var(--text-secondary); font-size: 0.98rem; line-height: 1.65;">
+              I am currently open to internships, software engineering roles, and collaborative projects. Feel free to send a message directly or connect via email and social platforms.
+            </p>
+          </div>
+
+          <div class="contact-card-item">
+            <div class="contact-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-title">Email Address</div>
+              <a href="mailto:prachibele8@gmail.com" class="contact-item-val">prachibele8@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card-item">
+            <div class="contact-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-title">LinkedIn Profile</div>
+              <a href="https://www.linkedin.com/in/prachi-bele-8a7150292" target="_blank" rel="noopener noreferrer" class="contact-item-val">prachi-bele-8a7150292</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Glassmorphism Form Panel -->
+        <div class="contact-form-panel reveal-right">
+          <form id="contact-form" action="https://formsubmit.co/prachibele8@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_subject" value="New Portfolio Message for Prachi Sharad Bele" />
+            <div class="form-group">
+              <input type="text" id="name" name="name" class="form-control" placeholder=" " required />
+              <label for="name" class="form-label">Your Full Name</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" class="form-control" placeholder=" " required />
+              <label for="email" class="form-label">Your Email Address</label>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" class="form-control" placeholder=" " />
+              <label for="subject" class="form-label">Subject / Topic</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-control" rows="4" placeholder=" " required></textarea>
+              <label for="message" class="form-label">Message Details</label>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+
+            <div id="form-feedback" class="form-feedback" style="display: none;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. FOOTER
+       ========================================================================== -->
+  <footer class="footer reveal">
+    <div class="footer-container">
+      <a href="#home" class="logo" aria-label="Prachi Bele Portfolio Home">
+        <div class="logo-mark">PB</div>
+        <span class="logo-text">Prachi Bele</span>
+      </a>
+
+      <ul class="footer-nav">
+        <li><a href="#home" class="footer-link">Home</a></li>
+        <li><a href="#about" class="footer-link">About</a></li>
+        <li><a href="#education" class="footer-link">Education</a></li>
+        <li><a href="#skills" class="footer-link">Skills</a></li>
+        <li><a href="#experience" class="footer-link">Experience</a></li>
+        <li><a href="#projects" class="footer-link">Projects</a></li>
+        <li><a href="#achievements" class="footer-link">Achievements</a></li>
+        <li><a href="#contact" class="footer-link">Contact</a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Prachi Sharad Bele. All rights reserved.
+        </div>
+
+        <button class="back-to-top" aria-label="Back to top of page" title="Back to top">
+          ↑
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
